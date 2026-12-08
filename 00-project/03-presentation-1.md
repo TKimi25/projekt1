@@ -18,7 +18,7 @@
 * Akik gyors, pontos és hivatkozásokkal alátámasztott válaszokat keresnek bonyolult játékhelyzetekben.
 
 ---
-# Tervezett hatókör
+# Tervezett hatókör (beletartozik)
 
 * Mobilon is használható webalkalmazás.
 * Szabálykönyvek feltöltése (szöveges PDF vagy Markdown).
@@ -27,7 +27,7 @@
 * Állítások alátámasztása pontos forráshelyekkel.
 
 ---
-# Tervezett hatókör
+# Tervezett hatókör (nem tartozik bele)
 
 * Teljes játékmotor.
 * Gépi ellenfél.
