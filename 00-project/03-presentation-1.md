@@ -18,7 +18,7 @@
 * Akik gyors, pontos és hivatkozásokkal alátámasztott válaszokat keresnek bonyolult játékhelyzetekben.
 
 ---
-# Tervezett hatókör (Beletartozik)
+# Tervezett hatókör
 
 * Mobilon is használható webalkalmazás.
 * Szabálykönyvek feltöltése (szöveges PDF vagy Markdown).
@@ -27,7 +27,7 @@
 * Állítások alátámasztása pontos forráshelyekkel.
 
 ---
-# Tervezett hatókör (Nem része)
+# Tervezett hatókör
 
 * Teljes játékmotor.
 * Gépi ellenfél.
@@ -44,14 +44,14 @@
 6. Kérdések, megjegyzések mentése, hibás válaszok jelölése.
 
 ---
-# Következő lépések (Fejlesztés)
+# Következő lépések
 
 * Önálló dokumentumfeldolgozó és lekérdezési folyamat kialakítása.
 * Reszponzív webes felület és tartós adattárolás implementálása.
 * Git-alapú repozitórium létrehozása futtatási útmutatóval.
 
 ---
-# Következő lépések (Kutatás)
+# Következő lépések
 
 * Kulcsszavas vs. szemantikus visszakeresés összehasonlítása.
 * Egyszerű darabolás vs. szakaszhierarchiát kezelő RAG-megoldás mérése.
